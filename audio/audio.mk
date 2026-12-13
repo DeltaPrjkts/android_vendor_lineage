@@ -58,3 +58,29 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/alarm_ringtones/plasma-mobile_unfamiliar.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/plasma-mobile_unfamiliar.ogg \
     $(LOCAL_PATH)/alarm_ringtones/plasma-mobile_wink.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/plasma-mobile_wink.ogg \
     $(LOCAL_PATH)/alarm_ringtones/plasma-mobile_wubstep.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/plasma-mobile_wubstep.ogg \
+    
+# DeltaPrjkts Sounds
+# Source: PIKASONIC (https://www.youtube.com/channel/UC2ne9XqtBWKJKLfIAKtmjAg)
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/alarm_ringtones/DeltaPrjkts_Forward.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/alarms/DeltaPrjkts_Forward.ogg \
+    $(LOCAL_PATH)/alarm_ringtones/DeltaPrjkts_ForwardDaycore.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/alarms/DeltaPrjkts_ForwardDaycore.ogg \
+    $(LOCAL_PATH)/alarm_ringtones/DeltaPrjkts_Imagine.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/alarms/DeltaPrjkts_Imagine.ogg \
+    $(LOCAL_PATH)/alarm_ringtones/DeltaPrjkts_ImagineDaycore.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/alarms/DeltaPrjkts_ImagineDaycore.ogg \
+    $(LOCAL_PATH)/alarm_ringtones/DeltaPrjkts_Inside.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/alarms/DeltaPrjkts_Inside.ogg \
+    $(LOCAL_PATH)/alarm_ringtones/DeltaPrjkts_InsideDaycore.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/alarms/DeltaPrjkts_InsideDaycore.ogg \
+    $(LOCAL_PATH)/alarm_ringtones/DeltaPrjkts_InsideAlt.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/alarms/DeltaPrjkts_InsideAlt.ogg \
+    $(LOCAL_PATH)/alarm_ringtones/DeltaPrjkts_InsideAltDaycore.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/alarms/DeltaPrjkts_InsideAltDaycore.ogg \
+    $(LOCAL_PATH)/alarm_ringtones/DeltaPrjkts_Shine.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/alarms/DeltaPrjkts_Shine.ogg \
+    $(LOCAL_PATH)/alarm_ringtones/DeltaPrjkts_ShineDaycore.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/alarms/DeltaPrjkts_ShineDaycore.ogg \
+    $(LOCAL_PATH)/alarm_ringtones/DeltaPrjkts_Forward.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/DeltaPrjkts_Forward.ogg \
+    $(LOCAL_PATH)/alarm_ringtones/DeltaPrjkts_ForwardDaycore.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/DeltaPrjkts_ForwardDaycore.ogg \
+    $(LOCAL_PATH)/alarm_ringtones/DeltaPrjkts_Imagine.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/DeltaPrjkts_Imagine.ogg \
+    $(LOCAL_PATH)/alarm_ringtones/DeltaPrjkts_ImagineDaycore.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/DeltaPrjkts_ImagineDaycore.ogg \
+    $(LOCAL_PATH)/alarm_ringtones/DeltaPrjkts_Inside.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/DeltaPrjkts_Inside.ogg \
+    $(LOCAL_PATH)/alarm_ringtones/DeltaPrjkts_InsideDaycore.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/DeltaPrjkts_InsideDaycore.ogg \
+    $(LOCAL_PATH)/alarm_ringtones/DeltaPrjkts_InsideAlt.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/DeltaPrjkts_InsideAlt.ogg \
+    $(LOCAL_PATH)/alarm_ringtones/DeltaPrjkts_InsideAltDaycore.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/DeltaPrjkts_InsideAltDaycore.ogg \
+    $(LOCAL_PATH)/alarm_ringtones/DeltaPrjkts_Shine.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/DeltaPrjkts_Shine.ogg \
+    $(LOCAL_PATH)/alarm_ringtones/DeltaPrjkts_ShineDaycore.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/DeltaPrjkts_ShineDaycore.ogg \
+    $(LOCAL_PATH)/notifications/DeltaPrjkts_Uprise.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/notifications/DeltaPrjkts_Uprise.ogg \
+
